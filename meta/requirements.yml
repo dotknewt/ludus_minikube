@@ -1,3 +1,2 @@
 - name: dotknewt.ludus_docker
   src: https://github.com/dotknewt/ludus_docker
-  version: release-2

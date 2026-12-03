@@ -13,10 +13,8 @@ Install Minikube tooling on a Ludus Debian VM.
 roles:
   - name: dotknewt.ludus_minikube
     src: https://github.com/dotknewt/ludus_minikube
-    version: 2.0.0
   - name: dotknewt.ludus_docker
     src: https://github.com/dotknewt/ludus_docker
-    version: release-2
 ```
 
 ## Range Config
