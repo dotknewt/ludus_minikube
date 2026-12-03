@@ -1,6 +1,6 @@
 ---
 galaxy_info:
-  role_name: ludus_install_minikube
+  role_name: ludus_minikube
   author: dotknewt
   description: Install Minikube tooling on a Ludus Debian VM.
   license: AGPL-3.0-or-later

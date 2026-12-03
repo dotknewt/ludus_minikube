@@ -1,7 +1,7 @@
 ---
 - name: Install Docker before Minikube
   ansible.builtin.include_role:
-    name: dotknewt.linux_install_docker
+    name: dotknewt.ludus_docker
 
 - name: Download Minikube
   ansible.builtin.get_url:
@@ -19,12 +19,12 @@
   ansible.builtin.uri:
     url: https://dl.k8s.io/release/stable.txt
     return_content: true
-  register: ludus_install_minikube_kubectl_version
+  register: ludus_minikube_kubectl_version
 
 - name: Download kubectl
   ansible.builtin.get_url:
     url: "https://dl.k8s.io/release/{{ \
-      ludus_install_minikube_kubectl_version.content | trim \
+      ludus_minikube_kubectl_version.content | trim \
       }}/bin/linux/amd64/kubectl"
     dest: /usr/local/bin/kubectl
     owner: root
